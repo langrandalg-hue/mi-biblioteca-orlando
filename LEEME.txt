@@ -1,0 +1,34 @@
+MI BIBLIOTECA ORLANDO — V1.3
+Edición preparada para GitHub Pages
+
+CONTENIDO
+- index.html: página principal
+- app.js: funciones y datos locales
+- catalog.js: 67 fichas, 4 temas
+- manifest.json: configuración de aplicación instalable
+- apple-touch-icon.png, icon-192.png, icon-512.png, icon-1024.png: icono definitivo
+
+PUBLICACIÓN
+1. Crea un repositorio público con el nombre mi-biblioteca-orlando.
+2. Descomprime el ZIP y sube TODOS los archivos extraídos al nivel raíz.
+   No subas el ZIP sin descomprimir.
+3. En GitHub, Settings > Pages.
+4. Source: Deploy from a branch.
+5. Branch: main, carpeta /(root). Pulsa Save.
+6. Espera a que aparezca el enlace publicado (Visit site).
+   Si utilizas la cuenta langrandalg-hue, el enlace previsto es:
+   https://langrandalg-hue.github.io/mi-biblioteca-orlando/
+
+INSTALACIÓN EN IPHONE
+Abre el sitio publicado en Safari > Compartir > Añadir a pantalla de inicio.
+Activa Abrir como app web y toca Añadir.
+
+DATOS Y PRIVACIDAD
+El código y catálogo son públicos. No se incluyen credenciales ni datos personales
+de navegación. Los favoritos, notas, progreso y fichas propias se guardan en el
+navegador. Si ya tenías datos en la web anterior, exporta la copia en Datos e
+impórtala desde la nueva versión. El enlace de tu guía privada de Egipto se añade
+desde su ficha; nunca se incorpora al repositorio.
+
+Los documentales, pódcast y otros recursos externos necesitan conexión a Internet;
+algunos requieren suscripción. La disponibilidad de cada contenido puede variar.
